@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+# Secrets (copy .env.example to .env)
+.env
+
+# Local data: application DB, generated enterprise DB, query results.
+# Recreate with scripts/seed_enterprise_db.py; app.db is created on startup.
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/results/
