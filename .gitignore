@@ -1,0 +1,7 @@
+# Editor and OS files (backend/ and frontend/ have their own .gitignore)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
